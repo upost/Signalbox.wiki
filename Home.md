@@ -48,4 +48,4 @@ The following image shows how to wire it.
 Here's an older photo of the basic setup:
 ![](http://upcenter.de/wordpress/wp-content/uploads/raspberry-dcc.jpg)
 
-The Raspi is on the lower left, Signalbox (old version) on the upper left, a switch decoder on the upper right and the serial converter on the lower right.
+The Raspi is on the lower left, Signalbox (old version) on the upper left, nearly covering a Roco (N-scale) point, a switch decoder on the upper right and the serial converter on the lower right. The booster is outside this picture. Everything is connected and if you can switch the switch using the app in this setup, you've made it :-)
